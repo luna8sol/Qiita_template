@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# エディタ
+.vscode/
+.idea/
+*.swp
+*~
+
+# Claude のローカル状態
+.claude/
